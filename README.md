@@ -6,10 +6,12 @@
 
 > 对比图来自 Edge 中的知乎「发现」页登录弹窗。中间和右侧模拟了透明遮罩，展示的是对比度问题，不代表所有评论弹窗的遮罩都会变透明。
 
-## 安装
+## 安装与更新
+
+从 v1.0.1 起，同时支持问题评论、回答评论（`.CommentListModal`）和普通弹窗（`.Modal`）。如果已安装的是固定版本 v1.0.0，请手动更新并刷新知乎页面。
 
 1. 安装并启用 [Tampermonkey](https://www.tampermonkey.net/) 或 [Violentmonkey](https://violentmonkey.github.io/)。
-2. 打开 [zhihu-modal-close.user.js](./zhihu-modal-close.user.js)，点击 **Raw**，在脚本管理器中确认安装。如果只显示源码，可将全部源码复制到脚本管理器的新建脚本中并保存。
+2. [安装或更新脚本](https://raw.githubusercontent.com/Ubuntu1996/zhihu-modal-close/main/zhihu-modal-close.user.js)，在脚本管理器中确认。若只显示源码，可复制全部内容到脚本管理器中保存。
 3. 刷新已打开的知乎页面，再打开评论弹窗查看效果。
 
 ## 适用范围
